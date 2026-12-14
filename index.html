@@ -275,93 +275,55 @@
       <!-- 2. SECTION 2: THE PROBLEM WE SOLVE -->
       <section class="w-full py-12 sm:py-space-xl scroll-mt-16 relative bg-surface-container-low reveal-on-scroll" id="problem-section">
         <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-margin">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-            <!-- Left column: Text content and diagnostic cards (lg:col-span-7) -->
-            <div class="lg:col-span-7 space-y-space-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+            <!-- Left column: Headline, intro, and CTA (lg:col-span-5) -->
+            <div class="lg:col-span-5 space-y-space-md">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#0078D4]">
+                The Problem We Solve
+              </p>
               <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-on-surface tracking-tight leading-[1.15]">
                 Managing your digital presence should not depend on technical guesswork.
               </h2>
               <p class="text-base text-on-surface-variant max-w-2xl leading-relaxed">
                 When critical technical layers are fragmented between developers, domain registrars, and email hosts, business owners face blind spots.
               </p>
-              
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
-                <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-container-high/60 flex flex-col justify-between hover:shadow-md transition-all">
-                  <div class="text-xs text-primary font-bold mb-2">01</div>
-                  <p class="font-semibold text-base text-on-surface">
-                    Who actually owns and controls your company domain?
-                  </p>
-                </div>
-                <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-container-high/60 flex flex-col justify-between hover:shadow-md transition-all">
-                  <div class="text-xs text-primary font-bold mb-2">02</div>
-                  <p class="font-semibold text-base text-on-surface">
-                    Can you quickly add or suspend an employee email account?
-                  </p>
-                </div>
-                <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-container-high/60 flex flex-col justify-between hover:shadow-md transition-all">
-                  <div class="text-xs text-primary font-bold mb-2">03</div>
-                  <p class="font-semibold text-base text-on-surface">
-                    Is your business protected against email spoofing and weak account security?
-                  </p>
-                </div>
-                <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-container-high/60 flex flex-col justify-between hover:shadow-md transition-all">
-                  <div class="text-xs text-primary font-bold mb-2">04</div>
-                  <p class="font-semibold text-base text-on-surface">
-                    If your current developer disappeared tomorrow, could you recover your website?
-                  </p>
-                </div>
-              </div>
 
               <div class="pt-space-xs flex flex-wrap items-center gap-space-md">
-                <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#F59E0B] hover:bg-[#d97706] text-[#061329] text-sm px-5 py-3 rounded shadow font-bold flex-shrink-0 transition-colors" href="#assessment">
+                <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#F59E0B] hover:bg-[#d97706] text-[#061329] text-sm px-5 py-3 rounded shadow font-bold flex-shrink-0 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0078D4] focus-visible:ring-offset-2" href="#assessment">
                   Request a Digital Presence Review
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                  <svg class="w-4 h-4" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                 </a>
               </div>
             </div>
 
-            <!-- Right column: Professional advisory consultation (lg:col-span-5) -->
-            <div class="lg:col-span-5 relative flex items-center justify-center">
-              <div class="relative w-full max-w-[480px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/90 bg-white group flex flex-col justify-end">
-                <!-- Background Image Container -->
-                <div class="relative w-full h-[240px] sm:h-[320px] overflow-hidden">
-                  <img alt="Professional Digital Presence Advisory" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" src="assets/image/problem-we-solve.jfif">
-                </div>
-
-                <!-- Cloud Carving Waves overlapping the photo bottom -->
-                <div class="relative -mt-16 z-10 w-full pointer-events-none">
-                  <svg class="w-full h-auto block select-none drop-shadow-[0_-4px_8px_rgba(0,120,212,0.08)]" viewBox="0 0 480 110" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                      <linearGradient id="cloudMistGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stop-color="#00A4EF" stop-opacity="0.3" />
-                        <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.4" />
-                        <stop offset="100%" stop-color="#0078D4" stop-opacity="0.25" />
-                      </linearGradient>
-                    </defs>
-
-                    <!-- Back puffy cloud wave (soft cyan ambient mist) -->
-                    <path d="M 0 50 C 40 25, 85 28, 125 45 C 165 15, 230 10, 275 35 C 320 15, 390 20, 430 45 C 455 35, 475 40, 480 50 L 480 110 L 0 110 Z" fill="url(#cloudMistGrad)" />
-
-                    <!-- Middle puffy cloud wave (translucent light azure) -->
-                    <path d="M -10 65 C 30 40, 80 42, 120 60 C 160 30, 230 25, 270 52 C 315 30, 385 35, 425 62 C 455 50, 480 55, 490 65 L 490 110 L -10 110 Z" fill="#F0F9FF" fill-opacity="0.95" />
-
-                    <!-- Front puffy cloud wave (crisp white seamlessly joining the content box) -->
-                    <path d="M 0 78 C 35 55, 80 58, 120 72 C 155 45, 220 40, 265 65 C 310 42, 380 48, 420 74 C 450 62, 475 70, 480 78 L 480 110 L 0 110 Z" fill="#FFFFFF" />
-                  </svg>
-                </div>
-
-                <!-- Nice Write-up Content Container on Cloud Base -->
-                <div class="relative z-20 bg-white px-4 sm:px-6 pb-5 sm:pb-6 pt-1 space-y-2 sm:space-y-2.5">
-
-                  <h4 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">
-                    Zero guesswork. Full executive ownership in company hands.
-                  </h4>
-
-                  <p class="text-xs text-slate-600 leading-relaxed">
-                    We eliminate developer locks and fragmented logins &mdash; transferring every domain, mailbox, and hosting root directly to your corporate name.
+            <!-- Right column: Diagnostic questions as a quiet hairline list (lg:col-span-7) -->
+            <div class="lg:col-span-7">
+              <ol class="border-y border-slate-200/80 divide-y divide-slate-200/80">
+                <li class="group flex items-start gap-4 sm:gap-5 py-5 sm:py-6">
+                  <span class="flex-shrink-0 w-8 pt-0.5 text-xs font-bold tracking-widest text-[#0078D4] tabular-nums">01</span>
+                  <p class="text-base sm:text-lg font-semibold text-on-surface leading-snug max-w-2xl transition-colors group-hover:text-[#0078D4]">
+                    Who actually owns and controls your company domain?
                   </p>
-                </div>
-              </div>
+                </li>
+                <li class="group flex items-start gap-4 sm:gap-5 py-5 sm:py-6">
+                  <span class="flex-shrink-0 w-8 pt-0.5 text-xs font-bold tracking-widest text-[#0078D4] tabular-nums">02</span>
+                  <p class="text-base sm:text-lg font-semibold text-on-surface leading-snug max-w-2xl transition-colors group-hover:text-[#0078D4]">
+                    Can you quickly add or suspend an employee email account?
+                  </p>
+                </li>
+                <li class="group flex items-start gap-4 sm:gap-5 py-5 sm:py-6">
+                  <span class="flex-shrink-0 w-8 pt-0.5 text-xs font-bold tracking-widest text-[#0078D4] tabular-nums">03</span>
+                  <p class="text-base sm:text-lg font-semibold text-on-surface leading-snug max-w-2xl transition-colors group-hover:text-[#0078D4]">
+                    Is your business protected against email spoofing and weak account security?
+                  </p>
+                </li>
+                <li class="group flex items-start gap-4 sm:gap-5 py-5 sm:py-6">
+                  <span class="flex-shrink-0 w-8 pt-0.5 text-xs font-bold tracking-widest text-[#0078D4] tabular-nums">04</span>
+                  <p class="text-base sm:text-lg font-semibold text-on-surface leading-snug max-w-2xl transition-colors group-hover:text-[#0078D4]">
+                    If your current developer disappeared tomorrow, could you recover your website?
+                  </p>
+                </li>
+              </ol>
             </div>
           </div>
         </div>
