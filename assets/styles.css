@@ -25,6 +25,12 @@ body {
   min-height: 100svh;
 }
 
+/* General full-viewport section (svh avoids mobile browser chrome) */
+.section-viewport {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
 /* Hero Section Banner Background */
 .hero-banner-bg {
   background-image: 
